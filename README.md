@@ -2,8 +2,12 @@
 
 Machine Learning models and pipelines to predict proteomics values from mRNA expression data.
 
+**Official Codebase for the Paper:**  
+> Ochoteco-Asensio, J., et al. (2022). **"Predicting missing proteomics values from mRNA expression data using machine learning"**. *Computational and Structural Biotechnology Journal*.  
+> **DOI:** [10.1016/j.csbj.2022.04.017](https://doi.org/10.1016/j.csbj.2022.04.017)
+
 ## Project Overview
-This repository contains the research and implementation of various machine learning strategies (including Recursive Feature Elimination - RFE) to bridge the gap between transcriptomics and proteomics.
+This repository contains the research and implementation of the machine learning strategies described in the paper. The study demonstrates how transcriptomics data can be used to accurately predict missing protein abundance levels using Recursive Feature Elimination (RFE) and various regression models.
 
 ## Directory Structure
 - **`scripts/`**: Core logic and analysis scripts.
